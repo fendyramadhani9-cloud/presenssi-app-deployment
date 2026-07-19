@@ -18,4 +18,4 @@
 
 // Ganti host/IP/port ini sesuai alamat server backend kamu, contoh:
 // define('API_BASE_URL', 'http://192.168.1.10/presensi-app/backend/api');
-define('API_BASE_URL', 'http://localhost/presensi-app/backend/api');
+define('API_BASE_URL', 'http://backend/api');
