@@ -1,3 +1,5 @@
+
+
 # 📋 Presensi App Deployment with Docker & AWS
 
 Deployment project of a PHP-based Student Attendance Application using Docker and Amazon Web Services (AWS).
@@ -220,6 +222,8 @@ Throughout this project, I gained hands-on experience in:
 - Basic DevOps Workflow
 
 ---
+NOTEE !!!
+When deploying to AWS, it is better to separate the MySQL container and switch to an AWS MySQL database service; otherwise, adding EC2 instances also adds containers, resulting in each EC2 instance having its own database and leading to inconsistent results.
 
 ## 👨‍💻 Author
 
